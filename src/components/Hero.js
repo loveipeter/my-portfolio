@@ -16,7 +16,7 @@ export default function Hero() {
         <div className={styles.identity}>
           <p className={styles.status}>
             <span className={styles.dot} aria-hidden="true" />
-            {profile.availability} · {profile.location}
+            {profile.location}
           </p>
 
           <h1 className={styles.name}>

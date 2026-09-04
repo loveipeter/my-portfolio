@@ -12,7 +12,7 @@ const CLOSE_TO_HEART =
 export const profile = {
   name: 'Peter Lovei',
   credential: 'PhD',
-  role: 'Data experience designer',
+  role: 'Assistant Professor',
   tagline: 'Data · Design · Software',
   location: 'Veszprém, Hungary',
   availability: 'Open to work',
