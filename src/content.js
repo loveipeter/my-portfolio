@@ -35,8 +35,7 @@ export const about = [
     .
   </>,
   <>
-    I relocated to Veszprem, Hungary in September, 2026 and am actively looking
-    for a job!
+    I relocated to Veszprem, Hungary in September, 2026!
   </>,
   <>
     As part of my application process I am using this channel to introduce my
